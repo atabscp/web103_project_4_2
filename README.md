@@ -1,6 +1,6 @@
 # WEB103 Project 5 - _Bolt Bucket_
 
-Submitted by: **Christopher Mendez**
+Submitted by: 
 
 About this web app: **Create and customize your own car!**
 
