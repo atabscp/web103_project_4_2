@@ -1,0 +1,44 @@
+.app {
+  background: url('./assets/background.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  width: 100vw;
+  height: 100vh;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  padding-bottom: 50px;
+}
+
+.title {
+  color: #eee;
+}
+
+.loadingMessage {
+  display: grid;
+  padding-top: 5rem;
+  place-items: center;
+  font-weight: bold;
+}
+
+.button-container {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+}
+
+form {
+  max-width: 500px;
+  margin-inline: auto;
+}
+
+span {
+  display: block;
+  color: rgb(115, 2, 12);
+  background-color: #eee;
+  margin-top: -1rem;
+  padding-inline: 0.5rem;
+  border-radius: 0.25rem;
+  margin-bottom: 1rem;
+}
